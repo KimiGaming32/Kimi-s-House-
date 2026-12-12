@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>KimiGaming64's Homepage</title>
+	<meta charset="UTF-8">
+	<meta name="KimiGaming64's House" content="">
+	<link rel="stylesheet" href="styles.css">
+	<link rel="icon" type="image/png" href="Kenny Earthbound1500.png">
+	<style>
+
+
+	body {
+		background-image: url("horse rider remake (minecraft).png");
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		background-attachment: fixed;
+		font-family: "Monogram", sans-serif;
+		font-size: 50px;
+		image-rendering: pixelated;
+		image-rendering: crisp-edges;
+		height: 200vh;
+	}
+	h1{
+		text-align: center;
+	}
+	p{
+		color: #222;
+		text-align: center;
+	}
+	h3{
+		text-align: center;
+	}
+	div.container {
+		text-align: center;
+	}
+
+	ul.myUL {
+		display: inline-block;
+		text-align: left;
+	}
+	</style>
+</head>
+
+<body>
+<div class="house-title">
+<span class="house-window house-window-left" aria-hidden="true"></span>
+<span class="house-window house-window-right" aria-hidden="true"></span>
+<span class="house-door" aria-hidden="true"></span>
+<h1 class="modern-outline house-heading">Kimi's House</h1>
+</div>
+<div class="container profile">
+<img src="veado mugshot 1.png" alt="me">
+<div class="profile-description">
+<h3 class="modern-outline">Hello, My name is Kimi and welcome to my house</h3>
+<h3 class="modern-outline">I have a Youtube Channel mostly variety</h3>
+<h3 class="modern-outline">I also have a itch.io where i post my games</h3>
+</div>
+</div>
+<h3 class="modern-outline game-title">Here are the games I made:</h3>
+<div class="game-embeds">
+<div class="game-embed"><iframe title="TARKROS YEAR: 9999 by KimiGaming64" src="https://itch.io/embed/2989524?bg_color=000000&amp;fg_color=ffe762&amp;link_color=ffe762&amp;border_color=ffe762"><a href="https://kimigaming64.itch.io/tarkros-year-9999">TARKROS YEAR: 9999 by KimiGaming64</a></iframe></div>
+<div class="game-embed"><iframe title="Unlucky Unger (GBJam13) by KimiGaming64" src="https://itch.io/embed/3899225?bg_color=ffe762&amp;fg_color=b86f50&amp;link_color=fb922b&amp;border_color=fb922b"><a href="https://kimigaming64.itch.io/unlucky-unger-gbjam13">Unlucky Unger (GBJam13) by KimiGaming64</a></iframe></div>
+<div class="game-embed"><iframe title="Adventure Boy (Pre-Alpha) by KimiGaming64" src="https://itch.io/embed/2674269?link_color=3f2832"><a href="https://kimigaming64.itch.io/adventure-boy-pre-alpha">Adventure Boy (Pre-Alpha) by KimiGaming64</a></iframe></div>
+</div>
+<div class="row">
+    <div class="container">
+    <ul class="text-box software-box">
+    <p>Softwares i used:</p>
+    </ul>
+    </div>
+    <div class="container">
+    <ul class="text-box games-box">
+    <p>Favorite Games:</p>
+    </ul>
+    </div>
+    <div class="container">
+    <ul class="text-box languages-box">
+    <p>Programming languages i used:</p>
+    </ul>
+    </div>
+</div>
+<div class="row">
+<div class="container">
+<ul class="text-box software-box">
+    <li>Zed Editor</li>
+    <li>Kdenlive</li>
+    <li>Paint.NET</li>
+    <li>Pixelorama</li>
+	<li>Blender</li>
+	<li>GB Studio</li>
+	<li>Godot</li>
+	<li>Blockbench</li>
+	<li>OpenToonz</li>
+	<li>Aseprite/Libresprite</li>
+	<li>OBS Studio</li>
+	<li>Audacity</li>
+</ul>
+</div>
+<div class="container">
+<ul class="text-box games-box">
+	<li>Fallout 1 & 2</li>
+	<li>Minecraft</li>
+	<li>Doom 1 & 2</li>
+	<li>Cave Story</li>
+	<li>Fire Emblem</li>
+	<li>Half-Life 1 & 2</li>
+	<li>Live A Live</li>
+	<li>Earthbound</li>
+	<li>Welcome To Basingstoke</li>
+	<li>Metroid</li>
+	<li>Resident Evil</li>
+	<li>Balatro</li>
+	<li>Spelunky</li>
+	<li>Animal Well</li>
+	<li>UFO 50</li>
+</ul>
+</div>
+<div class="container">
+<ul class="text-box languages-box">
+	<li>Java</li>
+	<li>HTML</li>
+	<li>Python</li>
+	<li>Lua</li>
+	<li>C/C++</li>
+	<li>Ruby</li>
+</ul>
+</div>
+</div>
+<script>
+document.querySelectorAll(".text-box li, .text-box p, .profile-description h3, .game-title, .house-heading").forEach((element) => {
+    const characters = Array.from(element.textContent);
+    element.textContent = "";
+    characters.forEach((character, index) => {
+        if (/\s/.test(character)) {
+            element.appendChild(document.createTextNode(character));
+            return;
+        }
+        const letter = document.createElement("span");
+        letter.className = "wave-letter";
+        letter.style.animationDelay = `${index * -0.07}s`;
+        letter.textContent = character;
+        element.appendChild(letter);
+    });
+});
+</script>
+</body>
+</html>
