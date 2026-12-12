@@ -1,2 +1,2 @@
 # Kimi-s-House-
-My Personal HTML Page (can sometimes be my portfolio
+My Personal HTML Page (can sometimes be my portfolio)
